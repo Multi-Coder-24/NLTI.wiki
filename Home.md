@@ -1,7 +1,9 @@
-# Included are the commands and global cool down of each command that work through Next Level Twitch Integration (NLTI)
+
 
 [Get Started](https://github.com/DDX5/NLTI/wiki/Setup)
-
+----
+# Included are the commands and global cool down of each command that work through Next Level Twitch Integration (NLTI)
+## These commands are unique to multicoder, for other streamers please see their list, For streamers click Get Started to help get you set up.
 | Command           | Cool down seconds (Global)     | Description                         |
 |-------------------|--------------------------------|-------------------------------------|
 | !MCGameDay       | 60                              | Turns the game to day               |
