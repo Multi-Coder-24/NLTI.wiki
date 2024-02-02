@@ -1,5 +1,6 @@
 # Included are the commands and global cool down of each command that work through Next Level Twitch Integration (NLTI)
 
+[Get Started](https://github.com/DDX5/NLTI/wiki/Setup)
 
 | Command           | Cool down seconds (Global)     | Description                         |
 |-------------------|--------------------------------|-------------------------------------|
