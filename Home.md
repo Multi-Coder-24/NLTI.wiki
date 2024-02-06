@@ -4,16 +4,16 @@
 ----
 # Included are the commands and global cool down of each command that work through Next Level Twitch Integration (NLTI)
 ## These commands are unique to multicoder, for other streamers please see their list, For streamers click Get Started to help get you set up.
-| Command           | Cool down seconds (Global)     | Description                         |
-|-------------------|--------------------------------|-------------------------------------|
-| !MCGameDay       | 60                              | Turns the game to day               |
-| !MCGameNight     | 60                              | Turns the game to night             |
-| !MCSoundCreeper  | 30                              | Plays the creeper hiss sound        |
-| !MCSoundZombie   | 30                              | Plays the zombie groan sound        |
-| !MCSpawnCreeper  | 180                             | Spawns creeper near all players     |
-| !MCSpawnZombie   | 180                             | Spawns zombie near all players      |
-| !MCSpawnSkeleton | 180                             | Spawns skeleton near all players    |
-| !MCEffectHunger  | 120                             | Gives players hunger for 10 seconds |
-| !MCEffectHealing | 120                             | Gives players healing for 5 seconds |
-| !MCHurtPlayer    | 180                             | Hurts players for 3 health points   |
-| !MCRemoveHeld    | 180                             | Removes the held item from players  |
+| Command               | Cool down seconds (Global)     | Description                         |
+|-----------------------|--------------------------------|-------------------------------------|
+| minecraft Day         | 60                              | Turns the game to day               |
+| minecraft Night       | 60                              | Turns the game to night             |
+| minecraft NCreeper    | 30                              | Plays the creeper hiss sound        |
+| minecraft NZombie     | 30                              | Plays the zombie groan sound        |
+| minecraft SCreeper    | 180                             | Spawns creeper near all players     |
+| minecraft SZombie     | 180                             | Spawns zombie near all players      |
+| minecraft SSkeleton   | 180                             | Spawns skeleton near all players    |
+| minecraft Hunger      | 120                             | Gives players hunger for 10 seconds |
+| minecraft Heal        | 120                             | Gives players healing for 5 seconds |
+| minecraft Hurt        | 180                             | Hurts players for 3 health points   |
+| minecraft Swipe       | 180                             | Removes the held item from players  |
