@@ -1,10 +1,18 @@
 # Welcome to NLTI, Next Level Twitch Integration.
 
-This page will help get you ready to run NLTI yourself. Once you are ready please follow the instructions and use the helper images if you are stuck.
+This page will help get you ready to ru1. n NLTI yourself. Once you are ready please follow the instructions.
 
 ## Prerequisites
-* Minecraft Neoforge 1.20.2
+* Minecraft Fabric 1.20.2
 * Twitch access token
 ----
-For this mod to work you will need both jar files, the nlti-mod.jar file is the mod you load into minecraft. the nlti-bot.jar is a standalone
-application you **MUST** run alongside the mod for the connection to work correctly.
+There is a simple process to get the mod set up.
+1. Create a new world in which you wish to run, you can open an existing world
+2. Wait until you have loaded into the world then exit the game.
+3. Open the NLTI.properties file in your run directory.
+4. Put your token and username in the corresponding variables.
+5. Re-launch the game and make sure you go live.
+6. Open the world and wait until you have loaded in. NLTI will put a message in your chat that it has connected.
+7. When you are ready run the command /NLTI Start in your game to begin the integration.
+
+## Should you need to stop the integration at any time use /NLTI Stop if you restart the integration use /NLTI Reset to reset all cooldowns
