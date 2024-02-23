@@ -4,16 +4,16 @@
 ----
 # Included are the commands and global cool down of each command that work through Next Level Twitch Integration (NLTI)
 ## These commands are unique to multicoder, for other streamers please see their list, For streamers click Get Started to help get you set up.
-| Command               | Cool down seconds (Global)     | Description                         |
-|-----------------------|--------------------------------|-------------------------------------|
-| minecraft Day         | 60                              | Turns the game to day               |
-| minecraft Night       | 60                              | Turns the game to night             |
-| minecraft NCreeper    | 30                              | Plays the creeper hiss sound        |
-| minecraft NZombie     | 30                              | Plays the zombie groan sound        |
-| minecraft SCreeper    | 180                             | Spawns creeper near all players     |
-| minecraft SZombie     | 180                             | Spawns zombie near all players      |
-| minecraft SSkeleton   | 180                             | Spawns skeleton near all players    |
-| minecraft Hunger      | 120                             | Gives players hunger for 10 seconds |
-| minecraft Heal        | 120                             | Gives players healing for 5 seconds |
-| minecraft Hurt        | 180                             | Hurts players for 3 health points   |
-| minecraft Swipe       | 180                             | Removes the held item from players  |
+| Command               | Cool down seconds (Global)      | Description                            |
+|-----------------------|---------------------------------|----------------------------------------|
+| !MC-Creeper           | 60                              | Spawns a Creeper near all players      |
+| !MC-Skeleton          | 60                              | Spawns a Skeleton near all players     |
+| !MC-Zombie            | 60                              | Spawns a Zombie near all players       |
+| !MC-Enderman          | 60                              | Spawns an Enderman near all players    |
+| !MC-Spider            | 60                              | Spawns a Spider near all players       |
+| !MC-Witch             | 60                              | Spawns a Witch near all players        |
+| !MC-Vindicator        | 60                              | Spawns a Vindicator near all players   |
+| !MC-Husk              | 60                              | Spawns a Husk near all players         |
+| !MC-Pillager          | 60                              | Spawns a Pillager near all players     |
+| !MC-Piglin            | 60                              | Spawns a Piglin near all players       |
+| !MC-Stray             | 60                              | Spawns a Stray near all players        |
