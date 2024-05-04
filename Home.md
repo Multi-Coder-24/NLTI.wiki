@@ -32,3 +32,5 @@
 | !MC-Food              | 180/40                           | Gives 3 golden carrots to all players                     |
 | !MC-Night             | 60/20                            | Sets the game to night time                               |
 | !MC-Day               | 60/20                            | Sets the game to day time                                 |
+| !MC-HealthMinus       | 60/20                            | Removes 1 Heart from the max health of all players        |
+| !MC-HealthPlus        | 60/20                            | Adds 1 Heart to the max health of all players             |
