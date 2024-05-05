@@ -3,3 +3,6 @@
 |-----------------------|-----------------------------------|-----------------------------------------------------------|
 | !MC-Night             | 60/20                             | Sets the game to night time                               |
 | !MC-Day               | 60/20                             | Sets the game to day time                                 |
+| !MC-WeatherThunder    | 60/20                             | Sets the weather to thunder                               |
+| !MC-WeatherRain       | 60/20                             | Sets the weather to rain                                  |
+| !MC-WeatherClear      | 60/20                             | Sets the weather to clear                                 |
