@@ -7,4 +7,4 @@ The Potion commands give all players a potion effect for 20 seconds.<br>
 The Player commands effect the players directly and will have a description to help explain more.<br>
 The World commands effect the world in various ways and will have a description to explain more.
 
-## [Mob Commands](https://google.com)|[Potion Commands](https://google.com)|[Player Commands](https://google.com)|[World Commands](https://google.com)
+## [Mob Commands](https://github.com/DDX5/NLTI/wiki/Mob-Commands)|[Potion Commands](https://github.com/DDX5/NLTI/wiki/Potion-Commands)|[Player Commands](https://github.com/DDX5/NLTI/wiki/Player-Commands)|[World Commands](https://github.com/DDX5/NLTI/wiki/World-Commands)
