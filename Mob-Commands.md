@@ -1,4 +1,4 @@
-## [Potion Commands]()|[Player Commands]()|[World Commands]()|[Home](https://github.com/DDX5/NLTI/wiki)
+## [Potion Commands](https://github.com/DDX5/NLTI/wiki/Potion-Commands)|[Player Commands](https://github.com/DDX5/NLTI/wiki/Player-Commands)|[World Commands](https://github.com/DDX5/NLTI/wiki/World-Commands)|[Home](https://github.com/DDX5/NLTI/wiki)
 | Command               | Cool down seconds (Normal/Chaos)  |
 |-----------------------|-----------------------------------|
 | !MC-Creeper           | 60/20                             |
