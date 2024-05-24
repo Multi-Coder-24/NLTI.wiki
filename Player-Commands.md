@@ -12,3 +12,5 @@
 | !MC-Speed150          | 60/20                             | Sets all players walk speed to 150%                       |
 | !MC-Speed200          | 60/20                             | Sets all players walk speed to 200%                       |
 | !MC-Hungry            | 60/20                             | Sets all players hunger to 1 bar and 0 saturation         |
+| !MC-Sleepless         | 180/40                            | Disables Sleeping and spawn setting                       |
+| !MC-Sleepful          | 180/40                            | Enables Sleeping and spawn setting                        |
