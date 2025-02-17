@@ -1,6 +1,8 @@
 Welcome to Next Level Twitch Integration By Multicoder,
 this wiki will act as your guide to the commands and what they do.
 
+We are in the process of adding listeners for subscriptions, bits and gifted subs. You will be able to trigger special events or run commands (configurable)
+
 The commands are split into categories for convenience and are as follows,<br>
 The Mob commands spawn a mob near all players.<br>
 The Potion commands give all players a potion effect for 20 seconds.<br>
