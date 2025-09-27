@@ -1,4 +1,4 @@
-## [Mob Commands](https://github.com/DDX5/NLTI/wiki/Mob-Commands)|[Potion Commands](https://github.com/DDX5/NLTI/wiki/Potion-Commands)|[World Commands](https://github.com/DDX5/NLTI/wiki/World-Commands)|[Home](https://github.com/DDX5/NLTI/wiki)
+## [Mob Commands](https://github.com/DDX5/NLTI/wiki/Mob-Commands) | [Potion Commands](https://github.com/DDX5/NLTI/wiki/Potion-Commands) | [World Commands](https://github.com/DDX5/NLTI/wiki/World-Commands) | [Home](https://github.com/DDX5/NLTI/wiki)
 | Command               | Cool down seconds (Normal/Chaos)  | Description                                               |
 |-----------------------|-----------------------------------|-----------------------------------------------------------|
 | !MC-Steal             | 60/20                             | Takes the held item from all players                      |
